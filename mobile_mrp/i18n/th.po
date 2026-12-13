@@ -1,0 +1,35 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* mobile_mrp
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Language: th\n"
+
+#. module: mobile_mrp
+#. odoo-python
+#: code:addons/mobile_mrp/models/mobile_api.py:0
+msgid "Work orders"
+msgstr "ใบสั่งงาน"
+
+#. module: mobile_mrp
+#. odoo-python
+#: code:addons/mobile_mrp/models/mobile_workorder_service.py:0
+msgid "Start"
+msgstr "เริ่ม"
+
+#. module: mobile_mrp
+#. odoo-python
+#: code:addons/mobile_mrp/models/mobile_workorder_service.py:0
+msgid "Pause"
+msgstr "หยุดชั่วคราว"
+
+#. module: mobile_mrp
+#. odoo-python
+#: code:addons/mobile_mrp/models/mobile_workorder_service.py:0
+msgid "Done"
+msgstr "เสร็จ"
